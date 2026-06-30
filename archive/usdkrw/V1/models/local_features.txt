@@ -1,0 +1,15 @@
+Spread_Term_M2000
+Spread_Term_M1980
+Spread_Consensus_F12
+USDKRW_M1980_F24
+Convexity_M1980
+Convexity_M2000
+USDKRW_M2000_F24
+USDKRW_M1980_F12
+USDKRW_M2000_F12
+Vol_Adj_Spread_Term_M1980
+USDKRW_M2000_F6
+Vol_Adj_Convexity_M1980
+HMM_Prob_Shock
+VOL_Acceleration
+USDKRW_M1980_F6

@@ -1,0 +1,288 @@
+import os
+import json
+
+def generate_notebook(asset):
+    asset_lower = asset.lower()
+    
+    # Define JSON notebook structure
+    notebook = {
+     "cells": [
+      {
+       "cell_type": "markdown",
+       "metadata": {},
+       "source": [
+        f"# {asset} V16 Strict OOS Interactive Viewer\n",
+        "\n",
+        "이 노트북은 **V16 Strict OOS (Strict Out-of-Sample)** 모델의 결과를 대화형 Plotly 차트와 ipywidgets 슬라이더를 통해 시각화하고, 진입 임계치(Threshold)에 따른 백테스트 성과를 동적으로 테스트할 수 있도록 지원합니다."
+       ]
+      },
+      {
+       "cell_type": "code",
+       "execution_count": None,
+       "metadata": {},
+       "outputs": [],
+       "source": [
+        "import pandas as pd\n",
+        "import numpy as np\n",
+        "import plotly.graph_objects as go\n",
+        "import plotly.offline as pyo\n",
+        "import ipywidgets as widgets\n",
+        "from IPython.display import display, clear_output\n",
+        "from sklearn.metrics import f1_score\n",
+        "import os\n",
+        "import warnings\n",
+        "warnings.filterwarnings('ignore')\n",
+        "\n",
+        "# Initialize offline mode once to inject Plotly.js locally inside the notebook\n",
+        "pyo.init_notebook_mode(connected=False)"
+       ]
+      },
+      {
+       "cell_type": "code",
+       "execution_count": None,
+       "metadata": {},
+       "outputs": [],
+       "source": [
+        "# Load V16 Final Data\n",
+        f"csv_path = 'outputs/{asset_lower}_v16_final.csv'\n",
+        "try:\n",
+        "    df = pd.read_csv(csv_path)\n",
+        "    df['Date'] = pd.to_datetime(df['Date'])\n",
+        "    print(f'Successfully loaded V16 data. Length: {{len(df)}} weeks.')\n",
+        "except Exception as e:\n",
+        "    print(f'Error loading data from {{csv_path}}: {{e}}')"
+       ]
+      },
+      {
+       "cell_type": "code",
+       "execution_count": None,
+       "metadata": {},
+       "outputs": [],
+       "source": [
+        "min_year = df['Date'].dt.year.min()\n",
+        "max_year = df['Date'].dt.year.max()\n",
+        "\n",
+        "# Load default threshold\n",
+        "default_threshold = 0.40\n",
+        "try:\n",
+        "    with open('models/meta_threshold.txt', 'r') as f_t:\n",
+        "        default_threshold = float(f_t.readline().strip())\n",
+        "except:\n",
+        "    pass\n",
+        "\n",
+        "year_slider = widgets.IntRangeSlider(\n",
+        "    value=[2020, max_year],\n",
+        "    min=min_year,\n",
+        "    max=max_year,\n",
+        "    step=1,\n",
+        "    description='Year Range:',\n",
+        "    continuous_update=False,\n",
+        "    layout=widgets.Layout(width='600px')\n",
+        ")\n",
+        "\n",
+        "kma_dropdown = widgets.Dropdown(\n",
+        "    options=['KMA OFF', 'KMA ON'],\n",
+        "    value='KMA OFF',\n",
+        "    description='KMA Line:',\n",
+        "    layout=widgets.Layout(width='200px')\n",
+        ")\n",
+        "\n",
+        "thresh_slider = widgets.FloatSlider(\n",
+        "    value=default_threshold,\n",
+        "    min=0.0,\n",
+        "    max=1.0,\n",
+        "    step=0.01,\n",
+        "    description='Threshold:',\n",
+        "    continuous_update=False,\n",
+        "    layout=widgets.Layout(width='600px')\n",
+        ")\n",
+        "\n",
+        "out = widgets.Output()\n",
+        "\n",
+        "def update_plot(change=None):\n",
+        "    with out:\n",
+        "        clear_output(wait=True)\n",
+        "        start_year, end_year = year_slider.value\n",
+        "        threshold = thresh_slider.value\n",
+        "        kma_display = kma_dropdown.value\n",
+        "        \n",
+        "        mask = (df['Date'].dt.year >= start_year) & (df['Date'].dt.year <= end_year)\n",
+        "        plot_df = df[mask].copy()\n",
+        "        \n",
+        "        if plot_df.empty:\n",
+        "            print(\"No data in selected date range.\")\n",
+        "            return\n",
+        "            \n",
+        "        plot_df['Custom_Signal'] = np.where(plot_df['Meta_Probability'] >= threshold, plot_df['Primary_Side'], 0)\n",
+        "        \n",
+        "        hist_mask = plot_df['Meta_Target'].notna()\n",
+        "        if hist_mask.sum() > 0:\n",
+        "            y_true = plot_df.loc[hist_mask, 'Meta_Target'].astype(int)\n",
+        "            y_pred = (plot_df.loc[hist_mask, 'Meta_Probability'] >= threshold).astype(int)\n",
+        "            score = f1_score(y_true, y_pred, pos_label=1, zero_division=0)\n",
+        "        else:\n",
+        "            score = 0.0\n",
+        "            \n",
+        "        fig = go.Figure()\n",
+        "        \n",
+        f"        valid_close = plot_df['{asset}_Close']\n",
+        "        future_start_date = None\n",
+        "        if valid_close.isna().any():\n",
+        "            future_start_date = plot_df.loc[valid_close.isna(), 'Date'].min()\n",
+        "            \n",
+        f"        # 1. Close Price Trace (Actual Close)\n",
+        f"        fig.add_trace(go.Scatter(\n",
+        f"            x=plot_df['Date'],\n",
+        f"            y=plot_df['{asset}_Close'],\n",
+        f"            mode='lines',\n",
+        f"            name='{asset} Close',\n",
+        f"            line=dict(color='black', width=2.0),\n",
+        f"            hovertemplate='<b>Date:</b> %{{x|%Y-%m-%d}}<br><b>Price:</b> %{{y:.4f}}<extra></extra>'\n",
+        f"        ))\n",
+        f"        \n",
+        f"        # 2. V16 Predicted Close Trace (Dashed Blue Line)\n",
+        f"        fig.add_trace(go.Scatter(\n",
+        f"            x=plot_df['Date'],\n",
+        f"            y=plot_df['V16_Predicted_Close'],\n",
+        f"            mode='lines',\n",
+        f"            name='V16 Predicted',\n",
+        f"            line=dict(color='#1f77b4', width=2.0, dash='dash'),\n",
+        f"            hovertemplate='<b>Date:</b> %{{x|%Y-%m-%d}}<br><b>Predicted:</b> %{{y:.4f}}<extra></extra>'\n",
+        f"        ))\n",
+        f"        \n",
+        f"        # 3. KAMA 10 Trace\n",
+        f"        if kma_display == 'KMA ON' and 'KAMA_10' in plot_df.columns:\n",
+        f"            fig.add_trace(go.Scatter(\n",
+        f"                x=plot_df['Date'],\n",
+        f"                y=plot_df['KAMA_10'].ffill(),\n",
+        f"                mode='lines',\n",
+        f"                name='KAMA 10',\n",
+        f"                line=dict(color='orange', width=1.5, dash='dot'),\n",
+        f"                hovertemplate='<b>Date:</b> %{{x|%Y-%m-%d}}<br><b>KAMA:</b> %{{y:.4f}}<extra></extra>'\n",
+        f"            ))\n",
+        f"            \n",
+        f"        # 4. Meta Probability Trace on y2\n",
+        f"        fig.add_trace(go.Scatter(\n",
+        f"            x=plot_df['Date'],\n",
+        f"            y=plot_df['Meta_Probability'],\n",
+        f"            mode='lines',\n",
+        f"            name='Meta Probability',\n",
+        f"            line=dict(color='purple', width=1.0, dash='dash'),\n",
+        f"            yaxis='y2',\n",
+        f"            hovertemplate='<b>Date:</b> %{{x|%Y-%m-%d}}<br><b>Meta Prob:</b> %{{y:.1%}}<extra></extra>'\n",
+        f"        ))\n",
+        "        \n",
+        "        # 4. Signal Regions (Green for Long, Red for Short) - Grouped adjacent signals\n",
+        "        start_idx = None\n",
+        "        current_sig = 0\n",
+        "        shapes = []\n",
+        "        for i in range(len(plot_df)):\n",
+        "            sig = plot_df['Custom_Signal'].iloc[i]\n",
+        "            if sig != current_sig:\n",
+        "                if start_idx is not None and current_sig != 0:\n",
+        "                    color = 'green' if current_sig == 1 else 'red'\n",
+        "                    shapes.append(dict(\n",
+        "                        type='rect', xref='x', yref='paper',\n",
+        "                        x0=plot_df['Date'].iloc[start_idx], x1=plot_df['Date'].iloc[i],\n",
+        "                        y0=0, y1=1, fillcolor=color, opacity=0.12, line_width=0, layer='below'\n",
+        "                    ))\n",
+        "                if sig != 0:\n",
+        "                    start_idx = i\n",
+        "                    current_sig = sig\n",
+        "                else:\n",
+        "                    start_idx = None\n",
+        "                    current_sig = 0\n",
+        "        if start_idx is not None and current_sig != 0:\n",
+        "            color = 'green' if current_sig == 1 else 'red'\n",
+        "            shapes.append(dict(\n",
+        "                type='rect', xref='x', yref='paper',\n",
+        "                x0=plot_df['Date'].iloc[start_idx], x1=plot_df['Date'].iloc[-1],\n",
+        "                y0=0, y1=1, fillcolor=color, opacity=0.12, line_width=0, layer='below'\n",
+        "            ))\n",
+        "            \n",
+        "        # Draw vertical line for future start\n",
+        "        if future_start_date is not None:\n",
+        "            shapes.append(dict(\n",
+        "                type='line', xref='x', yref='paper',\n",
+        "                x0=future_start_date, x1=future_start_date,\n",
+        "                y0=0, y1=1, line=dict(color='red', width=1.5, dash='dot')\n",
+        "            ))\n",
+        "            \n",
+        "        fig.update_layout(\n",
+        f"            title=f'{asset} V16 Model Regime Analysis | Dynamic F1-Score: {{score*100:.2f}}% (Threshold: {{threshold:.2f}})',\n",
+        "            xaxis_title='Date',\n",
+        "            yaxis_title='Price',\n",
+        "            yaxis2=dict(\n",
+        "                title='Meta Probability',\n",
+        "                overlaying='y',\n",
+        "                side='right',\n",
+        "                range=[0, 1],\n",
+        "                tickformat='.0%'\n",
+        "            ),\n",
+        "            hovermode='x unified',\n",
+        "            height=600,\n",
+        "            template='plotly_white',\n",
+        "            shapes=shapes\n",
+        "        )\n",
+        "        \n",
+        "        # Render natively using Plotly Offline iplot\n",
+        "        pyo.iplot(fig, show_link=False)\n",
+        "\n",
+        "year_slider.observe(update_plot, names='value')\n",
+        "thresh_slider.observe(update_plot, names='value')\n",
+        "kma_dropdown.observe(update_plot, names='value')\n",
+        "\n",
+        "display(widgets.VBox([\n",
+        "    widgets.HBox([year_slider, kma_dropdown]),\n",
+        "    widgets.HBox([thresh_slider]),\n",
+        "    out\n",
+        "]))\n",
+        "\n",
+        "# Initialize plot\n",
+        "update_plot()"
+       ]
+      }
+     ],
+     "metadata": {
+      "kernelspec": {
+       "display_name": "Python 3",
+       "language": "python",
+       "name": "python3"
+      },
+      "language_info": {
+       "codemirror_mode": {
+        "name": "ipython",
+        "version": 3
+       },
+       "file_extension": ".py",
+       "mimetype": "text/x-python",
+       "name": "python",
+       "nbconvert_exporter": "python",
+       "pygments_lexer": "ipython3",
+       "version": "3.8.0"
+      }
+     },
+     "nbformat": 4,
+     "nbformat_minor": 2
+    }
+    
+    # Target Path
+    target_dir = f'{asset}/V16_Strict_OOS'
+    os.makedirs(target_dir, exist_ok=True)
+    
+    target_path = os.path.join(target_dir, f'{asset}_V16_Interactive_Viewer.ipynb')
+    
+    with open(target_path, 'w', encoding='utf-8') as f:
+        json.dump(notebook, f, indent=1, ensure_ascii=False)
+    print(f"Generated Plotly-Offline-based notebook for {asset} at {target_path}")
+
+def main():
+    assets = [
+        'SP500', 'NASDAQ', 'KOSPI', 'DX', 'USDKRW',
+        'USDJPY', '10YUSB', 'GOLD', 'USDEUR', 'WTI'
+    ]
+    for asset in assets:
+        generate_notebook(asset)
+
+if __name__ == '__main__':
+    main()

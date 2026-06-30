@@ -1,0 +1,158 @@
+
+=================== Analyzing KOSPI ===================
+Total historical data points: 1641
+Total future data points: 50
+Overall Hist Correlation between Meta_Prob and Cumulative_Bias: 0.1480
+
+Regime-based Analysis (Historical):
+Bullish Regime Correlation: 0.2179 (Count: 726)
+Bearish Regime Correlation: 0.0173 (Count: 506)
+Ranging Regime Correlation: 0.0298 (Count: 397)
+2000 IT Bubble Correlation: 0.1381
+2008 Financial Crisis Correlation: -0.0918
+2020 COVID Era Correlation: 0.0601
+
+Rolling Correlation (26W Window) Statistics:
+count    1616.000000
+mean        0.044290
+std         0.295074
+min        -0.769052
+25%        -0.163382
+50%         0.071690
+75%         0.255857
+max         0.862170
+Name: Prob_Bias_Corr, dtype: float64
+Time Spent in Positive Correlation (>0.3): 19.62%
+Time Spent in Negative Correlation (<-0.3): 13.83%
+Time Spent in Neutral Correlation (-0.3 to 0.3): 65.02%
+
+Future Window Analysis (2026-06-26 onwards):
+Date: 2026-06-26 | Price: nan | Meta_Prob: 0.4305 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: 2.6974 | Rolling_Corr: 0.3329
+Date: 2026-07-03 | Price: nan | Meta_Prob: 0.4078 | Primary_Side: -1 | Custom_Sig: 0 | Cumulative_Bias: 2.0326 | Rolling_Corr: 0.3366
+Date: 2026-07-10 | Price: nan | Meta_Prob: 0.4473 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 1.8752 | Rolling_Corr: 0.3325
+Date: 2026-07-17 | Price: nan | Meta_Prob: 0.3804 | Primary_Side: -1 | Custom_Sig: 0 | Cumulative_Bias: 1.2527 | Rolling_Corr: 0.3453
+Date: 2026-07-24 | Price: nan | Meta_Prob: 0.4345 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: 0.2296 | Rolling_Corr: 0.3544
+Date: 2026-07-30 | Price: nan | Meta_Prob: 0.4279 | Primary_Side: -1 | Custom_Sig: 0 | Cumulative_Bias: -0.3589 | Rolling_Corr: 0.3589
+Date: 2026-08-07 | Price: nan | Meta_Prob: 0.4829 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: -0.2502 | Rolling_Corr: 0.3170
+Date: 2026-08-14 | Price: nan | Meta_Prob: 0.5401 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: -0.2987 | Rolling_Corr: 0.2361
+Date: 2026-08-21 | Price: nan | Meta_Prob: 0.7785 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: -1.5726 | Rolling_Corr: -0.0871
+Date: 2026-08-28 | Price: nan | Meta_Prob: 0.6593 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: -0.4797 | Rolling_Corr: -0.1663
+Date: 2026-09-04 | Price: nan | Meta_Prob: 0.7477 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: -1.2273 | Rolling_Corr: -0.2529
+Date: 2026-09-11 | Price: nan | Meta_Prob: 0.5916 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: -0.6357 | Rolling_Corr: -0.2488
+Date: 2026-09-17 | Price: nan | Meta_Prob: 0.5527 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 0.3475 | Rolling_Corr: -0.2630
+Date: 2026-09-25 | Price: nan | Meta_Prob: 0.5861 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: -0.2386 | Rolling_Corr: -0.2633
+Date: 2026-10-02 | Price: nan | Meta_Prob: 0.6256 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: -0.0602 | Rolling_Corr: -0.2869
+Date: 2026-10-09 | Price: nan | Meta_Prob: 0.5279 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: -0.5881 | Rolling_Corr: -0.2947
+Date: 2026-10-16 | Price: nan | Meta_Prob: 0.4236 | Primary_Side: 1 | Custom_Sig: 0 | Cumulative_Bias: -0.1536 | Rolling_Corr: -0.2833
+Date: 2026-10-23 | Price: nan | Meta_Prob: 0.4392 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 0.2855 | Rolling_Corr: -0.3099
+Date: 2026-10-30 | Price: nan | Meta_Prob: 0.4747 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: 0.2937 | Rolling_Corr: -0.3654
+Date: 2026-11-06 | Price: nan | Meta_Prob: 0.5796 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: -0.8259 | Rolling_Corr: -0.4657
+Date: 2026-11-13 | Price: nan | Meta_Prob: 0.4271 | Primary_Side: -1 | Custom_Sig: 0 | Cumulative_Bias: -0.0474 | Rolling_Corr: -0.5122
+Date: 2026-11-20 | Price: nan | Meta_Prob: 0.5222 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: -0.1846 | Rolling_Corr: -0.6051
+Date: 2026-11-27 | Price: nan | Meta_Prob: 0.5004 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 1.0635 | Rolling_Corr: -0.6628
+Date: 2026-12-04 | Price: nan | Meta_Prob: 0.4687 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 0.9406 | Rolling_Corr: -0.6789
+Date: 2026-12-11 | Price: nan | Meta_Prob: 0.6255 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: -0.2377 | Rolling_Corr: -0.6729
+Date: 2026-12-18 | Price: nan | Meta_Prob: 0.5566 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 0.9050 | Rolling_Corr: -0.6689
+Date: 2026-12-25 | Price: nan | Meta_Prob: 0.5566 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: -0.2772 | Rolling_Corr: -0.6816
+Date: 2027-01-01 | Price: nan | Meta_Prob: 0.5237 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 0.7744 | Rolling_Corr: -0.6530
+Date: 2027-01-08 | Price: nan | Meta_Prob: 0.5075 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: 0.2670 | Rolling_Corr: -0.6603
+Date: 2027-01-15 | Price: nan | Meta_Prob: 0.5776 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 0.4054 | Rolling_Corr: -0.5921
+Date: 2027-01-22 | Price: nan | Meta_Prob: 0.5776 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: 0.3025 | Rolling_Corr: -0.5755
+Date: 2027-01-29 | Price: nan | Meta_Prob: 0.5659 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 1.4479 | Rolling_Corr: -0.5573
+Date: 2027-02-05 | Price: nan | Meta_Prob: 0.5136 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: 0.9344 | Rolling_Corr: -0.5832
+Date: 2027-02-12 | Price: nan | Meta_Prob: 0.5516 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: -0.1393 | Rolling_Corr: -0.5886
+Date: 2027-02-19 | Price: nan | Meta_Prob: 0.5358 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: -0.1039 | Rolling_Corr: -0.4539
+Date: 2027-02-26 | Price: nan | Meta_Prob: 0.5358 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: -0.0368 | Rolling_Corr: -0.4218
+Date: 2027-03-05 | Price: nan | Meta_Prob: 0.4728 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: 0.1160 | Rolling_Corr: -0.2068
+Date: 2027-03-12 | Price: nan | Meta_Prob: 0.4744 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: -0.9151 | Rolling_Corr: -0.0657
+Date: 2027-03-19 | Price: nan | Meta_Prob: 0.5004 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 0.1419 | Rolling_Corr: -0.0714
+Date: 2027-03-26 | Price: nan | Meta_Prob: 0.5516 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: -0.9334 | Rolling_Corr: -0.0757
+Date: 2027-04-02 | Price: nan | Meta_Prob: 0.5147 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: -0.9406 | Rolling_Corr: -0.0467
+Date: 2027-04-09 | Price: nan | Meta_Prob: 0.4452 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: -1.0730 | Rolling_Corr: 0.0600
+Date: 2027-04-15 | Price: nan | Meta_Prob: 0.5851 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 0.0897 | Rolling_Corr: 0.0365
+Date: 2027-04-23 | Price: nan | Meta_Prob: 0.5659 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: -1.0421 | Rolling_Corr: 0.0058
+Date: 2027-04-30 | Price: nan | Meta_Prob: 0.5266 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: -1.0552 | Rolling_Corr: 0.0255
+Date: 2027-05-07 | Price: nan | Meta_Prob: 0.4581 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: -0.0456 | Rolling_Corr: 0.0798
+Date: 2027-05-14 | Price: nan | Meta_Prob: 0.4295 | Primary_Side: 1 | Custom_Sig: 0 | Cumulative_Bias: -0.5814 | Rolling_Corr: 0.1377
+Date: 2027-05-21 | Price: nan | Meta_Prob: 0.5198 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: -1.6370 | Rolling_Corr: 0.1340
+Date: 2027-05-28 | Price: nan | Meta_Prob: 0.5073 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: -1.6715 | Rolling_Corr: 0.1878
+Date: 2027-06-04 | Price: nan | Meta_Prob: 0.5792 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: -0.6179 | Rolling_Corr: 0.2432
+
+=================== Analyzing SP500 ===================
+Total historical data points: 1642
+Total future data points: 50
+Overall Hist Correlation between Meta_Prob and Cumulative_Bias: 0.2807
+
+Regime-based Analysis (Historical):
+Bullish Regime Correlation: 0.2955 (Count: 842)
+Bearish Regime Correlation: 0.1442 (Count: 311)
+Ranging Regime Correlation: 0.3503 (Count: 477)
+2000 IT Bubble Correlation: 0.2794
+2008 Financial Crisis Correlation: 0.6362
+2020 COVID Era Correlation: 0.0025
+
+Rolling Correlation (26W Window) Statistics:
+count    1617.000000
+mean        0.126620
+std         0.335775
+min        -0.658375
+25%        -0.145165
+50%         0.157988
+75%         0.398162
+max         0.925627
+Name: Prob_Bias_Corr, dtype: float64
+Time Spent in Positive Correlation (>0.3): 33.19%
+Time Spent in Negative Correlation (<-0.3): 12.85%
+Time Spent in Neutral Correlation (-0.3 to 0.3): 52.44%
+
+Future Window Analysis (2026-06-26 onwards):
+Date: 2026-06-26 | Price: nan | Meta_Prob: 0.3847 | Primary_Side: -1 | Custom_Sig: 0 | Cumulative_Bias: 2.6229 | Rolling_Corr: -0.3215
+Date: 2026-07-03 | Price: nan | Meta_Prob: 0.4174 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: 1.7276 | Rolling_Corr: -0.3236
+Date: 2026-07-10 | Price: nan | Meta_Prob: 0.4573 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: 0.6675 | Rolling_Corr: -0.3174
+Date: 2026-07-17 | Price: nan | Meta_Prob: 0.4083 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 0.4493 | Rolling_Corr: -0.3399
+Date: 2026-07-24 | Price: nan | Meta_Prob: 0.6258 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: -0.6887 | Rolling_Corr: -0.3882
+Date: 2026-07-31 | Price: nan | Meta_Prob: 0.4345 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: -1.5267 | Rolling_Corr: -0.3871
+Date: 2026-08-07 | Price: nan | Meta_Prob: 0.2999 | Primary_Side: -1 | Custom_Sig: 0 | Cumulative_Bias: -1.5267 | Rolling_Corr: -0.3446
+Date: 2026-08-14 | Price: nan | Meta_Prob: 0.5056 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: -1.0211 | Rolling_Corr: -0.3494
+Date: 2026-08-21 | Price: nan | Meta_Prob: 0.2531 | Primary_Side: -1 | Custom_Sig: 0 | Cumulative_Bias: -1.0211 | Rolling_Corr: -0.3160
+Date: 2026-08-28 | Price: nan | Meta_Prob: 0.2531 | Primary_Side: 1 | Custom_Sig: 0 | Cumulative_Bias: -1.0211 | Rolling_Corr: -0.2676
+Date: 2026-09-04 | Price: nan | Meta_Prob: 0.3033 | Primary_Side: -1 | Custom_Sig: 0 | Cumulative_Bias: -1.0211 | Rolling_Corr: -0.2243
+Date: 2026-09-11 | Price: nan | Meta_Prob: 0.4665 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: -1.4875 | Rolling_Corr: -0.2317
+Date: 2026-09-18 | Price: nan | Meta_Prob: 0.4764 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: -1.0111 | Rolling_Corr: -0.2620
+Date: 2026-09-25 | Price: nan | Meta_Prob: 0.2597 | Primary_Side: -1 | Custom_Sig: 0 | Cumulative_Bias: -0.5937 | Rolling_Corr: -0.2950
+Date: 2026-10-02 | Price: nan | Meta_Prob: 0.2597 | Primary_Side: 1 | Custom_Sig: 0 | Cumulative_Bias: -0.1364 | Rolling_Corr: -0.2809
+Date: 2026-10-09 | Price: nan | Meta_Prob: 0.2999 | Primary_Side: 1 | Custom_Sig: 0 | Cumulative_Bias: -0.5447 | Rolling_Corr: -0.2299
+Date: 2026-10-16 | Price: nan | Meta_Prob: 0.4665 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 0.5476 | Rolling_Corr: -0.1816
+Date: 2026-10-23 | Price: nan | Meta_Prob: 0.4746 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 1.4567 | Rolling_Corr: -0.1655
+Date: 2026-10-30 | Price: nan | Meta_Prob: 0.3458 | Primary_Side: -1 | Custom_Sig: 0 | Cumulative_Bias: 1.4567 | Rolling_Corr: -0.1748
+Date: 2026-11-06 | Price: nan | Meta_Prob: 0.2474 | Primary_Side: -1 | Custom_Sig: 0 | Cumulative_Bias: 0.9510 | Rolling_Corr: -0.1924
+Date: 2026-11-13 | Price: nan | Meta_Prob: 0.2474 | Primary_Side: 1 | Custom_Sig: 0 | Cumulative_Bias: 0.9510 | Rolling_Corr: -0.2016
+Date: 2026-11-20 | Price: nan | Meta_Prob: 0.4056 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 1.3566 | Rolling_Corr: -0.1876
+Date: 2026-11-27 | Price: nan | Meta_Prob: 0.4529 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 1.8095 | Rolling_Corr: -0.0873
+Date: 2026-12-04 | Price: nan | Meta_Prob: 0.4529 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 2.7289 | Rolling_Corr: -0.0131
+Date: 2026-12-11 | Price: nan | Meta_Prob: 0.4529 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 2.7054 | Rolling_Corr: 0.1401
+Date: 2026-12-18 | Price: nan | Meta_Prob: 0.4529 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: 2.2525 | Rolling_Corr: 0.1791
+Date: 2026-12-25 | Price: nan | Meta_Prob: 0.4529 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 2.7054 | Rolling_Corr: 0.2201
+Date: 2027-01-01 | Price: nan | Meta_Prob: 0.4529 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: 2.2525 | Rolling_Corr: 0.2365
+Date: 2027-01-08 | Price: nan | Meta_Prob: 0.3758 | Primary_Side: -1 | Custom_Sig: 0 | Cumulative_Bias: 1.7860 | Rolling_Corr: 0.2249
+Date: 2027-01-15 | Price: nan | Meta_Prob: 0.3944 | Primary_Side: -1 | Custom_Sig: 0 | Cumulative_Bias: 1.3114 | Rolling_Corr: 0.2249
+Date: 2027-01-22 | Price: nan | Meta_Prob: 0.3769 | Primary_Side: 1 | Custom_Sig: 0 | Cumulative_Bias: 1.3114 | Rolling_Corr: 0.3442
+Date: 2027-01-29 | Price: nan | Meta_Prob: 0.3723 | Primary_Side: 1 | Custom_Sig: 0 | Cumulative_Bias: 1.3114 | Rolling_Corr: 0.3976
+Date: 2027-02-05 | Price: nan | Meta_Prob: 0.4615 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 1.7729 | Rolling_Corr: 0.3824
+Date: 2027-02-12 | Price: nan | Meta_Prob: 0.4627 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: 0.9045 | Rolling_Corr: 0.4885
+Date: 2027-02-19 | Price: nan | Meta_Prob: 0.4192 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: 0.0324 | Rolling_Corr: 0.4222
+Date: 2027-02-26 | Price: nan | Meta_Prob: 0.4703 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 0.0499 | Rolling_Corr: 0.3169
+Date: 2027-03-05 | Price: nan | Meta_Prob: 0.4245 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: -0.8275 | Rolling_Corr: 0.2288
+Date: 2027-03-12 | Price: nan | Meta_Prob: 0.3339 | Primary_Side: -1 | Custom_Sig: 0 | Cumulative_Bias: -0.3746 | Rolling_Corr: 0.3600
+Date: 2027-03-18 | Price: nan | Meta_Prob: 0.4724 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: -0.3551 | Rolling_Corr: 0.4015
+Date: 2027-03-26 | Price: nan | Meta_Prob: 0.3381 | Primary_Side: -1 | Custom_Sig: 0 | Cumulative_Bias: 0.0978 | Rolling_Corr: 0.3502
+Date: 2027-04-02 | Price: nan | Meta_Prob: 0.3541 | Primary_Side: 1 | Custom_Sig: 0 | Cumulative_Bias: 0.0978 | Rolling_Corr: 0.3102
+Date: 2027-04-09 | Price: nan | Meta_Prob: 0.3861 | Primary_Side: -1 | Custom_Sig: 0 | Cumulative_Bias: 0.0978 | Rolling_Corr: 0.2445
+Date: 2027-04-16 | Price: nan | Meta_Prob: 0.5474 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 0.6452 | Rolling_Corr: 0.2112
+Date: 2027-04-23 | Price: nan | Meta_Prob: 0.3743 | Primary_Side: 1 | Custom_Sig: 0 | Cumulative_Bias: 0.6452 | Rolling_Corr: 0.2076
+Date: 2027-04-30 | Price: nan | Meta_Prob: 0.4421 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: -0.2583 | Rolling_Corr: 0.1931
+Date: 2027-05-07 | Price: nan | Meta_Prob: 0.4431 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 0.6475 | Rolling_Corr: 0.2078
+Date: 2027-05-14 | Price: nan | Meta_Prob: 0.4828 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: 0.5839 | Rolling_Corr: 0.2235
+Date: 2027-05-21 | Price: nan | Meta_Prob: 0.4948 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 0.6083 | Rolling_Corr: 0.2057
+Date: 2027-05-28 | Price: nan | Meta_Prob: 0.4828 | Primary_Side: -1 | Custom_Sig: -1 | Cumulative_Bias: 0.5500 | Rolling_Corr: 0.1752
+Date: 2027-06-03 | Price: nan | Meta_Prob: 0.4611 | Primary_Side: 1 | Custom_Sig: 1 | Cumulative_Bias: 1.0111 | Rolling_Corr: 0.1575

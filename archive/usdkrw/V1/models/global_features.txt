@@ -1,0 +1,10 @@
+Spread_Term_M1980
+Convexity_M1980
+M2000_Available
+USDKRW_M1980_VOL4_F6
+Vol_Adj_Convexity_M1980
+USDKRW_M1980_F24
+USDKRW_M1980_F12
+Vol_Adj_Spread_Term_M1980
+VOL_Acceleration
+USDKRW_M1980_F6

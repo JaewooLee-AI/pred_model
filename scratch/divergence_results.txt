@@ -1,0 +1,129 @@
+
+=================== KOSPI Divergence Regime Analysis ===================
+
+[Type A: Peak Reversal (Energy Bias < 0, Freq Bias > 0)]
+Historical occurrences: 48 weeks out of 1641 (2.93%)
+Average Forward Returns after Type A:
+  4W Forward Return: -3.64% | Price Drop Rate: 87.50%
+  8W Forward Return: -4.98% | Price Drop Rate: 85.42%
+  12W Forward Return: -5.30% | Price Drop Rate: 83.33%
+
+Sample Historical Type A Periods:
+  Period: 1996-06-22 ~ 1996-06-22 | Price Range: 856.36 ~ 856.36 | Max 12W Drop: -8.71%
+  Period: 1997-08-09 ~ 1997-08-16 | Price Range: 760.84 ~ 748.41 | Max 12W Drop: -34.65%
+  Period: 1998-05-02 ~ 1998-05-09 | Price Range: 421.22 ~ 373.04 | Max 12W Drop: -18.38%
+  Period: 1998-07-18 ~ 1998-07-18 | Price Range: 330.35 ~ 330.35 | Max 12W Drop: -0.72%
+  Period: 2002-08-23 ~ 2002-09-13 | Price Range: 740.51 ~ 718.17 | Max 12W Drop: -9.12%
+  Period: 2003-01-24 ~ 2003-01-24 | Price Range: 609.43 ~ 609.43 | Max 12W Drop: 2.52%
+  Period: 2004-07-23 ~ 2004-07-29 | Price Range: 737.51 ~ 735.34 | Max 12W Drop: 12.62%
+  Period: 2007-10-12 ~ 2007-11-16 | Price Range: 2026.43 ~ 1926.20 | Max 12W Drop: -17.88%
+
+[Type B: Bottom Reversal (Energy Bias > 0, Freq Bias < 0)]
+Historical occurrences: 35 weeks out of 1641 (2.13%)
+Average Forward Returns after Type B:
+  4W Forward Return: 4.81% | Price Rise Rate: 94.29%
+  8W Forward Return: 6.84% | Price Rise Rate: 91.43%
+  12W Forward Return: 7.81% | Price Rise Rate: 91.43%
+
+Sample Historical Type B Periods:
+  Period: 2001-03-30 ~ 2001-04-13 | Price Range: 523.22 ~ 516.10 | Max 12W Rise: 17.56%
+  Period: 2001-05-11 ~ 2001-05-11 | Price Range: 583.06 ~ 583.06 | Max 12W Rise: -2.46%
+  Period: 2004-11-05 ~ 2004-11-26 | Price Range: 860.68 ~ 858.12 | Max 12W Rise: 14.68%
+  Period: 2005-01-14 ~ 2005-01-21 | Price Range: 905.10 ~ 919.61 | Max 12W Rise: 9.62%
+  Period: 2005-09-02 ~ 2005-09-02 | Price Range: 1115.83 ~ 1115.83 | Max 12W Rise: 15.90%
+  Period: 2010-01-15 ~ 2010-01-15 | Price Range: 1701.80 ~ 1701.80 | Max 12W Rise: 1.33%
+  Period: 2010-07-02 ~ 2010-07-02 | Price Range: 1671.82 ~ 1671.82 | Max 12W Rise: 10.45%
+  Period: 2010-11-12 ~ 2010-11-26 | Price Range: 1913.12 ~ 1901.80 | Max 12W Rise: 8.31%
+
+Future Divergences (from 2026-06-26):
+  Date: 2026-07-24 | Type: Type B (Bottom Warn) | Cumulative_Bias: 0.230 | Freq_Bias: -16.667%
+  Date: 2026-09-17 | Type: Type B (Bottom Warn) | Cumulative_Bias: 0.348 | Freq_Bias: -16.667%
+
+=================== SP500 Divergence Regime Analysis ===================
+
+[Type A: Peak Reversal (Energy Bias < 0, Freq Bias > 0)]
+Historical occurrences: 35 weeks out of 1642 (2.13%)
+Average Forward Returns after Type A:
+  4W Forward Return: 0.69% | Price Drop Rate: 34.29%
+  8W Forward Return: -0.29% | Price Drop Rate: 42.86%
+  12W Forward Return: -0.12% | Price Drop Rate: 40.00%
+
+Sample Historical Type A Periods:
+  Period: 2000-12-15 ~ 2001-01-19 | Price Range: 1312.15 ~ 1342.54 | Max 12W Drop: -13.67%
+  Period: 2010-01-08 ~ 2010-02-05 | Price Range: 1144.98 ~ 1066.19 | Max 12W Drop: 2.89%
+  Period: 2014-04-25 ~ 2014-04-25 | Price Range: 1863.40 ~ 1863.40 | Max 12W Drop: 6.16%
+  Period: 2014-11-14 ~ 2014-11-21 | Price Range: 2039.82 ~ 2063.50 | Max 12W Drop: 0.77%
+  Period: 2015-01-09 ~ 2015-01-30 | Price Range: 2044.81 ~ 1994.99 | Max 12W Drop: 1.08%
+  Period: 2015-05-01 ~ 2015-05-01 | Price Range: 2108.29 ~ 2108.29 | Max 12W Drop: -1.36%
+  Period: 2015-05-29 ~ 2015-07-17 | Price Range: 2107.39 ~ 2126.64 | Max 12W Drop: -7.55%
+  Period: 2016-01-01 ~ 2016-01-01 | Price Range: 2043.94 ~ 2043.94 | Max 12W Drop: -0.39%
+
+[Type B: Bottom Reversal (Energy Bias > 0, Freq Bias < 0)]
+Historical occurrences: 47 weeks out of 1642 (2.86%)
+Average Forward Returns after Type B:
+  4W Forward Return: 2.76% | Price Rise Rate: 80.85%
+  8W Forward Return: 3.98% | Price Rise Rate: 82.98%
+  12W Forward Return: 5.84% | Price Rise Rate: 82.98%
+
+Sample Historical Type B Periods:
+  Period: 1995-10-27 ~ 1995-10-27 | Price Range: 579.70 ~ 579.70 | Max 12W Rise: 5.54%
+  Period: 1997-08-29 ~ 1997-08-29 | Price Range: 899.47 ~ 899.47 | Max 12W Rise: 7.07%
+  Period: 1997-11-28 ~ 1998-01-23 | Price Range: 955.40 ~ 957.59 | Max 12W Rise: 21.02%
+  Period: 2000-04-14 ~ 2000-04-21 | Price Range: 1356.56 ~ 1434.54 | Max 12W Rise: 9.02%
+  Period: 2008-11-28 ~ 2008-11-28 | Price Range: 896.24 ~ 896.24 | Max 12W Rise: -14.08%
+  Period: 2008-12-19 ~ 2008-12-26 | Price Range: 887.88 ~ 872.80 | Max 12W Rise: -11.95%
+  Period: 2009-03-20 ~ 2009-04-10 | Price Range: 768.54 ~ 856.56 | Max 12W Rise: 23.12%
+  Period: 2011-01-14 ~ 2011-02-04 | Price Range: 1293.24 ~ 1310.87 | Max 12W Rise: 4.78%
+
+Future Divergences (from 2026-06-26):
+  No divergence periods predicted in the future window.
+
+=================== USDKRW Divergence Regime Analysis ===================
+
+[Type A: Peak Reversal (Energy Bias < 0, Freq Bias > 0)]
+Historical occurrences: 89 weeks out of 1641 (5.42%)
+Average Forward Returns after Type A:
+  4W Forward Return: -0.63% | Price Drop Rate: 67.42%
+  8W Forward Return: -1.07% | Price Drop Rate: 58.43%
+  12W Forward Return: -1.33% | Price Drop Rate: 60.67%
+
+Sample Historical Type A Periods:
+  Period: 1998-10-16 ~ 1998-10-16 | Price Range: 1321.10 ~ 1321.10 | Max 12W Drop: -11.26%
+  Period: 1999-05-07 ~ 1999-05-07 | Price Range: 1202.20 ~ 1202.20 | Max 12W Drop: 0.07%
+  Period: 2001-11-30 ~ 2001-12-21 | Price Range: 1264.30 ~ 1299.50 | Max 12W Drop: 1.08%
+  Period: 2002-02-01 ~ 2002-03-01 | Price Range: 1308.40 ~ 1315.00 | Max 12W Drop: -6.50%
+  Period: 2002-03-29 ~ 2002-03-29 | Price Range: 1316.70 ~ 1316.70 | Max 12W Drop: -8.45%
+  Period: 2004-01-02 ~ 2004-01-02 | Price Range: 1195.00 ~ 1195.00 | Max 12W Drop: -3.15%
+  Period: 2007-04-13 ~ 2007-04-19 | Price Range: 928.90 ~ 928.50 | Max 12W Drop: -1.28%
+  Period: 2009-01-20 ~ 2009-01-30 | Price Range: 1374.00 ~ 1379.60 | Max 12W Drop: -3.09%
+
+[Type B: Bottom Reversal (Energy Bias > 0, Freq Bias < 0)]
+Historical occurrences: 92 weeks out of 1641 (5.61%)
+Average Forward Returns after Type B:
+  4W Forward Return: 0.85% | Price Rise Rate: 64.13%
+  8W Forward Return: 1.25% | Price Rise Rate: 64.13%
+  12W Forward Return: 1.92% | Price Rise Rate: 58.70%
+
+Sample Historical Type B Periods:
+  Period: 1995-03-31 ~ 1995-03-31 | Price Range: 772.48 ~ 772.48 | Max 12W Rise: 0.00%
+  Period: 1995-08-04 ~ 1995-08-11 | Price Range: 772.48 ~ 772.48 | Max 12W Rise: 0.00%
+  Period: 1996-05-17 ~ 1996-06-07 | Price Range: 780.23 ~ 788.18 | Max 12W Rise: 5.03%
+  Period: 1996-07-05 ~ 1996-07-26 | Price Range: 815.68 ~ 814.19 | Max 12W Rise: 1.83%
+  Period: 1997-02-28 ~ 1997-02-28 | Price Range: 862.12 ~ 862.12 | Max 12W Rise: 3.36%
+  Period: 1997-06-20 ~ 1997-06-20 | Price Range: 885.83 ~ 885.83 | Max 12W Rise: 2.39%
+  Period: 1997-08-22 ~ 1997-08-22 | Price Range: 898.11 ~ 898.11 | Max 12W Rise: 9.37%
+  Period: 1997-09-26 ~ 1997-09-26 | Price Range: 912.69 ~ 912.69 | Max 12W Rise: 72.73%
+
+Future Divergences (from 2026-06-26):
+  Date: 2026-11-13 | Type: Type B (Bottom Warn) | Cumulative_Bias: 0.473 | Freq_Bias: -16.667%
+  Date: 2026-11-20 | Type: Type B (Bottom Warn) | Cumulative_Bias: 1.018 | Freq_Bias: -16.667%
+  Date: 2026-11-27 | Type: Type B (Bottom Warn) | Cumulative_Bias: 1.018 | Freq_Bias: -33.333%
+  Date: 2026-12-04 | Type: Type B (Bottom Warn) | Cumulative_Bias: 1.018 | Freq_Bias: -16.667%
+  Date: 2026-12-18 | Type: Type B (Bottom Warn) | Cumulative_Bias: 1.018 | Freq_Bias: -16.667%
+  Date: 2026-12-25 | Type: Type B (Bottom Warn) | Cumulative_Bias: 1.018 | Freq_Bias: -16.667%
+  Date: 2027-01-01 | Type: Type B (Bottom Warn) | Cumulative_Bias: 1.018 | Freq_Bias: -16.667%
+  Date: 2027-01-08 | Type: Type B (Bottom Warn) | Cumulative_Bias: 1.018 | Freq_Bias: -16.667%
+  Date: 2027-01-15 | Type: Type B (Bottom Warn) | Cumulative_Bias: 0.546 | Freq_Bias: -33.333%
+  Date: 2027-01-22 | Type: Type B (Bottom Warn) | Cumulative_Bias: 0.546 | Freq_Bias: -16.667%
+  Date: 2027-01-29 | Type: Type B (Bottom Warn) | Cumulative_Bias: 0.546 | Freq_Bias: -16.667%
+  Date: 2027-03-29 | Type: Type B (Bottom Warn) | Cumulative_Bias: 0.575 | Freq_Bias: -16.667%
